@@ -1,0 +1,12 @@
+[
+  { "term": "Notebook", "category": "Computers" },
+  { "term": "Smartphone", "category": "Smartphones" },
+  { "term": "Headphone", "category": "Audio" },
+  { "term": "Gaming", "category": "Gaming" },
+  { "term": "Monitor", "category": "Computers" },
+  { "term": "Livro", "category": "Books" },
+  { "term": "Cadeira", "category": "Home" },
+  { "term": "Camera", "category": "Electronics" },
+  { "term": "TV", "category": "Electronics" },
+  { "term": "Running", "category": "Sports" }
+]

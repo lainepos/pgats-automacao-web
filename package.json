@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cypress run"
+    "test": "cypress run",
+    "test:k6": "k6 run test/k6/main.js",
+    "test:k6:dashboard": "set K6_WEB_DASHBOARD=true&& set K6_WEB_DASHBOARD_EXPORT=test/k6/results/dashboard.html&& k6 run test/k6/main.js"
   },
   "keywords": [],
   "author": "",
